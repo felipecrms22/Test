@@ -1,0 +1,33 @@
+cd .. (retorna diretório)
+cd X (entra no diretório)
+touch exemplo.txt (cria um arquivo txt vazio de nome exemplo)
+pwd (mostra diretório atual)
+mkdir (cria pasta)
+rm exemplo.txt (remove o arquivo)
+rm -r pasta (remove uma pasta)
+mv e cp movem e copiam, respectivamente
+
+ls (faz uma lista dos programas, usar flag -a permite ver escondidos)
+git init (inicializa git)
+git status (vê se tem pendências)
+git add . (adiciona tudo)
+git add X (adiciona X)
+git commit -m "mensagem" (commit com mensagem)
+git log (vê as mensagens)
+git log --oneline (mensagens resumidas)
+git show (vê o último commit)
+
+git branch (vê as branches)
+git branch nome (cria uma branch de nome "nome")
+git switch nome (muda para nome)
+git switch -c nome (muda e já vai para nome)
+
+git merge branch (vai da branch ATUAL para a outra)
+
+git diff (abre o terminal de diferenças NON STAGED | a -> primeiro (+), b -> segundo (-) | @@ -x,10 (- significa a, x é a linha que se pegou, 10 representa as linhas que foram pegas a partir de x)
+git diff HEAD (todas as diferenças)
+git diff --staged (diferenças entre o STAGED e o atual)
+git diff HEAD arquivo.txt (mostra somente as mudanças no determinado arquivo, em relação ao ponteiro antigo)
+
+
+git restore*
