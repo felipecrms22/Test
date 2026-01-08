@@ -13,6 +13,7 @@ git status (vê se tem pendências)
 git add . (adiciona tudo)
 git add X (adiciona X)
 git commit -m "mensagem" (commit com mensagem)
+git commit -am "mensagem" (commit de tudo + mensagem)
 git log (vê as mensagens)
 git log --oneline (mensagens resumidas)
 git show (vê o último commit)
@@ -39,6 +40,13 @@ git stash list (mostra os stash@{X})
 git stash apply stash@{2} (pegar um stash em específico)
 git stash drop stash@{2} (tirar o stash do stash)
 git stash clear (limpa tudo)
+
+git checkout -> FAZ TUDO
+
+git checkout sad9uik2 (vai para o commit, detached head)
+git switch -c asijd (faz uma branch, até no commit que estamos vendo)
+git restore --source HEAD~1 app.js (pode ser só git restore, default de --source é HEAD, no arquivo app.js)
+git restore --staged <filename> (remove o arquivo do commit)
 
 
 git restore*
