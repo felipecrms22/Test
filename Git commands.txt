@@ -28,6 +28,17 @@ git diff (abre o terminal de diferenças NON STAGED | a -> primeiro (+), b -> se
 git diff HEAD (todas as diferenças)
 git diff --staged (diferenças entre o STAGED e o atual)
 git diff HEAD arquivo.txt (mostra somente as mudanças no determinado arquivo, em relação ao ponteiro antigo)
+git diff branch1..branch2 (compara as 2 branches)
+gif diff branch1..branch2 patronus.txt (compara as 2 branches, no arquivo patronus.txt)
+gif diff 1237yuhasid 2183ijsd (compara dois hashes, endereços de commits)
+
+git stash (cria um "armazenamento temporário)
+git stash pop (pop no stash, refaz as mudanças salvas nele)
+git stash apply (mesma coisa, mas só copia o último stash, não o deleta)
+git stash list (mostra os stash@{X})
+git stash apply stash@{2} (pegar um stash em específico)
+git stash drop stash@{2} (tirar o stash do stash)
+git stash clear (limpa tudo)
 
 
 git restore*
